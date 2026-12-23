@@ -1,0 +1,9 @@
+/* The moment between the website and the booking page: the same blue and the same letters as both. */
+@font-face { font-family: "Libre Franklin"; src: url("LibreFranklin-Italic-latin.woff2") format("woff2"); font-weight: 600 900; font-style: italic; font-display: swap; }
+html { background: #004aad; color: #fdfeff; }
+body { margin: 0; font: 1.125rem/1.5 ui-sans-serif, system-ui, sans-serif; }
+main { box-sizing: border-box; max-width: 76rem; margin: 0 auto; padding: 1.25rem clamp(1.125rem, 4vw, 3.625rem) 4rem; }
+img { display: block; width: auto; height: 2.75rem; }
+h1 { max-width: 12ch; margin: 18vh 0 1rem; font: italic 900 clamp(2.75rem, 11vw, 6rem)/0.95 "Libre Franklin", sans-serif; letter-spacing: -0.04em; text-wrap: balance; }
+a { color: inherit; } p a { font-weight: 700; white-space: nowrap; }
+:focus-visible { outline: 3px solid #ffd166; outline-offset: 3px; }
